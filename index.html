@@ -1574,6 +1574,7 @@ function 查看詳細(r){
     ${rows('總營收','$'+格式化金額(r.total))}
     ${rows('現金收入','$'+格式化金額(r.cash))}
     ${rows('LINE Pay','$'+格式化金額(r.lp))}
+    ${rows('線上點餐金流','$'+格式化金額(+r.lp_online||0))}
     ${rows('台灣 PAY','$'+格式化金額(r.tw))}
     ${rows('Uber Eats','$'+格式化金額(r.uber))}
     ${r.brand==='b'?rows('熊貓','$'+格式化金額(+r.panda||0)):''}
